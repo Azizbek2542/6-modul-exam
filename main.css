@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #171717;
+}
+
+.container {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.blue-text {
+    color: #00BFFF;
+}
+
+.Movies-text {
+    font-family: Arial;
+    font-weight: 700;
+    font-style: Bold Italic;
+    font-size: 100px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-top: 0;
+    vertical-align: middle;
+}
+
+.first-bg-clr {
+    background-color: #2A2A2A;
+    padding: 40px 0px;
+}
+
+input {
+    width: 200px;
+    height: 39px;
+    border-radius: 5px;
+    background-color: white;
+    border: none;
+    padding-left: 10px;
+}
+
+.search-cont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+select {
+    width: 100px;
+    height: 39px;
+    border-radius: 5px;
+    border: none;
+    text-align: center;
+    font-family: Arial;
+    font-weight: 400;
+    font-style: 'Regular';
+    font-size: 16px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+
+.card {
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #333333;
+    box-shadow: 0px 0px 15px 0px #00000080;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.card img {
+    justify-self: center;
+}
+
+.name-p {
+    font-size: 19px !important;
+}
+
+.card p {
+    font-size: 16px;
+}
+
+.card button {
+    width: 75px;
+    height: 35px;
+    border-radius: 5px;
+    border: none;
+    background-color: #5CB85C;
+    color: white;
+    margin: 0 auto;
+}
+
+.info {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+main {
+    display: flex;
+    gap: 20px 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+@media(max-width:480px) {
+    .Movies-text {
+        font-size: 60px;
+    }
+    .search-cont {
+        margin: 0px 20px;
+    }
+}
+
+@media(max-width:380px) {
+    .search-cont {
+        display: grid;
+    }
+    select {
+        width: 91.5%;
+    }
+}
